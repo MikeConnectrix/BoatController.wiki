@@ -22,7 +22,7 @@ When you receive your Bot Controller it will come with firmware and web pages al
 
 Firmware updates can be applied in three ways:
 
-* Using the Update page in the devices settings web page and uploading new firmware from a bin file on your computer.
+* Using the Update page in the devices "Settings" web page and uploading new firmware from a bin file on your computer.
 * If the device has access to the Internet from your WIFI network, it will check on Github for any firmware updates and automatically download and install them.
 * Directly programming the device from your preferred ESP32 Development environment. Hold down the Enable button on the device and press the reset button to enter downloading state. The Device is compatible with the Arduino ESP32 DevKit library.
 
