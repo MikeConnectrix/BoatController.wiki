@@ -6,9 +6,9 @@ Select "Setup" to go to the settings web page:
 
 ## Parameters
 
-### Boat details - Boat name and type of Radio Receiver being used (if any)
-### WIF Details - Details of Infrastructure and Access Point names and access passwords
-### TFT Adjustments - Delay time in seconds between image transitions on TFT screen in Slideshow mode
+>*Boat details - Boat name and type of Radio Receiver being used (if any)
+>*WIF Details - Details of Infrastructure and Access Point names and access passwords
+>*TFT Adjustments - Delay time in seconds between image transitions on TFT screen in Slideshow mode
 
 ##Compass 
 
