@@ -16,7 +16,7 @@ Select "Setup" to go to the settings web page:
 
 > Setting these to all zero will reset the calibration and the board will begin recalibrating the compass again. This can take some time and is achieved by analysing the compass readings as they are received and making any necessary adjustments.
 
-Refer to the [Compass Calibration](compass_calibration) page for more details
+Refer to the [Compass Calibration](compass-calibration) page for more details
 
 ## Servo Controllers
 
