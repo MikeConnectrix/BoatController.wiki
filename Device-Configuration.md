@@ -16,10 +16,7 @@ Select "Setup" to go to the settings web page:
 
 > Setting these to all zero will reset the calibration and the board will begin recalibrating the compass again. This can take some time and is achieved by analysing the compass readings as they are received and making any necessary adjustments.
 
-> Moving the board in an exagerated manner after resetting the compass will speed up this process. A message of "Compass Bias adjusted" will appear in the debug screen as new observations are made by the device.
- 
-> The device will periodically update it's config file with new calibration data as it is determined (Once every 60 seconds if adjustments are made).
-If you change the devices settings without rebooting the device you risk having the changes lost as the compass re-writes a new setting file during updates.
+Refer to the [Compass Calibration](compass_calibration) page for more details
 
 ## Servo Controllers
 
