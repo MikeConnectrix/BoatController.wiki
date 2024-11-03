@@ -1,8 +1,4 @@
-Access the devices through its assigned IP Address and click the Hamburger menu in the top left of the default web page. 
-
-<image src="https://github.com/user-attachments/assets/7493daf6-670a-40d8-b737-81ace07ee6c9" width=600px />
-
-Select "Setup" to go to the settings web page:
+Access the devices [Web Page Settings](Access-Web-Page-Device-Settings). 
 
 ## Parameters
 * Boat details - Boat name and type of Radio Receiver being used (if any)
