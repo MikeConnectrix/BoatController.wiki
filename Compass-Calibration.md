@@ -32,7 +32,10 @@ If you have the control board plugged into your computers serial debug you will 
 
 ![image](https://github.com/user-attachments/assets/a4974800-bf62-4699-b788-305ed38456c3)
 
-The calibration process can be accelerated by moving the control board in an exaggerated manner. Rotate the board on all axis to allow the module to observe as many readings as possible.
+> The calibration process can be accelerated by moving the control board in an exaggerated manner. Rotate the board on all axis to allow the module to observe as many readings as possible.
+ 
+> The device will periodically update it's config file with new calibration data as it is determined (Once every 60 seconds if adjustments are made).
+If you change the devices settings without rebooting the device you risk having the changes lost as the compass re-writes a new setting file during updates.
 
 The compass absolute position can be observed on the Controllers home web page:
 
