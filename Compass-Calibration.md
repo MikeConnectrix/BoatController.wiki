@@ -32,5 +32,17 @@ If you have the control board plugged into your computers serial debug you will 
 
 ![image](https://github.com/user-attachments/assets/a4974800-bf62-4699-b788-305ed38456c3)
 
+The calibration process can be accelerated by moving the control board in an exaggerated manner. Rotate the board on all axis to allow the module to observe as many readings as possible.
+
+The compass absolute position can be observed on the Controllers home web page:
+
+![image](https://github.com/user-attachments/assets/c5c85234-23f9-4a1b-9e43-e45536633652)
+
+If the compass is not showing North when the compass is actually facing north (Usually due to how the board is mounted within the boat), adjust the reading offset value with a positive or negative value to correct the alignment. Press Save Changes and [reboot the controller](Reboot-Controller) to force the changes into effect. after alteration for the new value to take effect.
+
+Once calibrated the compass should be effective for locations within 50km of the location it was performed in. If moving outside this zone and greater accuracy is required perform the compass calibration again.
+
+
+
 
 
