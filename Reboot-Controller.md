@@ -2,7 +2,7 @@ The fastest way to reboot the controller, if access to the controller is availab
 
 ![image](https://github.com/user-attachments/assets/f692b082-6830-4af1-8a4e-78c7e192631d)
 
-Alternately, the device can simply be power cycled or rebooted from the [web settings page](web_setting_page):
+Alternately, the device can simply be power cycled or rebooted from the [web settings page](Access-Web-Page-Device-Settings):
 
 On the File Manager tab there is a button to reboot the controller:
 
