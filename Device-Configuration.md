@@ -1,5 +1,7 @@
 Access the devices [Web Page Settings](Access-Web-Page-Device-Settings). 
 
+![image](https://github.com/user-attachments/assets/8f7a36f0-89f9-413d-b002-6eb563caa623)
+
 ## Parameters
 * Boat details - Boat name and type of Radio Receiver being used (if any)
 * WIF Details - Details of Infrastructure and Access Point names and access passwords
